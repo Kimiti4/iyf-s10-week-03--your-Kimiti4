@@ -15,4 +15,8 @@
 `rmdir archive`
 `rm -r archive`
 
+## Task 5.3
+1. 6 files
+2. 1 file
+3. 201
 
